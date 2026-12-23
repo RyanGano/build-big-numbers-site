@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><clipPath id="site-icon-tile"><rect width="64" height="64" rx="14"/></clipPath></defs>
+  <g clip-path="url(#site-icon-tile)"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#12a06d"/>
+      <stop offset="1" stop-color="#075c3e"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="url(#bg)"/>
+  <rect x="30" y="11" width="4" height="9" fill="#ffffff"/>
+  <circle cx="32" cy="11" r="4" fill="#ffc933"/>
+  <rect x="8" y="29" width="6" height="14" rx="3" fill="#c9e8da"/>
+  <rect x="50" y="29" width="6" height="14" rx="3" fill="#c9e8da"/>
+  <rect x="12" y="18" width="40" height="36" rx="9" fill="#ffffff"/>
+  <path d="M12 45h40a9 9 0 0 1-9 9H21a9 9 0 0 1-9-9z" fill="#c9e8da"/>
+  <circle cx="23" cy="32" r="7.5" fill="#ffc933"/>
+  <circle cx="41" cy="32" r="7.5" fill="#ffc933"/>
+  <rect x="21.5" y="28" width="3" height="8" rx="1.5" fill="#075c3e"/>
+  <rect x="39.5" y="28" width="3" height="8" rx="1.5" fill="#075c3e"/>
+  <path d="M24 43q8 6.5 16 0" fill="none" stroke="#075c3e" stroke-width="4" stroke-linecap="round"/>
+</svg>
+</g>
+</svg>
